@@ -10,7 +10,7 @@
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="images/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-  <link rel="stylesheet" href="style.css?v=3f0bd8b">
+  <link rel="stylesheet" href="style.css?v=search1">
 </head>
 <body>
 
@@ -22,10 +22,6 @@
         <span class="brand-title">Photographer Support</span>
       </a>
 
-      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
-        <span></span><span></span>
-      </button>
-
       <nav class="site-nav" id="site-nav">
         <a href="index.html" class="active">Latest</a>
         <a href="#">Videos</a>
@@ -33,8 +29,29 @@
         <a href="#">Resources</a>
         <a href="#">Contact</a>
       </nav>
+
+      <div class="header-actions">
+        <button class="search-toggle" aria-label="Search" aria-expanded="false" aria-controls="search-panel">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+        </button>
+        <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="search-panel" id="search-panel" hidden>
+      <div class="search-inner">
+        <label class="search-field">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+          <input type="search" id="search-input" placeholder="Search posts, gear and how-tos" autocomplete="off" spellcheck="false" aria-label="Search the site">
+          <kbd class="search-esc">Esc</kbd>
+        </label>
+        <ol class="search-results" id="search-results" aria-live="polite"></ol>
+      </div>
     </div>
   </header>
+  <div class="search-backdrop" hidden></div>
 
   <section class="hero">
     <p class="eyebrow">Internal &middot; For Field Photographers</p>
@@ -43,7 +60,7 @@
   </section>
 
   <main class="content">
-    <article class="post">
+    <article class="post" id="waterbird-slider" data-date="2026-11-16" data-tags="Video, Gear, Slider, Waterbird">
       <div class="post-meta">
         <span class="tag">Video</span>
         <time datetime="2026-11-16">November 16, 2026</time>
@@ -68,7 +85,7 @@
 
         <h4 class="phase">1 &middot; Know the kit</h4>
 
-        <figure class="step">
+        <figure class="step" id="step-01">
           <img src="images/waterbird/01-parts.jpg" alt="Waterbird slider kit laid out on the floor: curved track, two stands, controller and motor" loading="lazy">
           <figcaption>
             <span class="step-num">01</span>
@@ -83,7 +100,7 @@
           </figcaption>
         </figure>
 
-        <figure class="step">
+        <figure class="step" id="step-02">
           <img src="images/waterbird/02-controller.jpg" alt="Close-up of the Waterbird controller with dials, buttons and joystick" loading="lazy">
           <figcaption>
             <span class="step-num">02</span>
@@ -95,7 +112,7 @@
 
         <h4 class="phase">2 &middot; Set up the slider</h4>
 
-        <figure class="step">
+        <figure class="step" id="step-03">
           <img src="images/waterbird/03-brakes.jpg" alt="Hand flipping a brake lever on the slider track" loading="lazy">
           <figcaption>
             <span class="step-num">03</span>
@@ -105,7 +122,7 @@
           </figcaption>
         </figure>
 
-        <figure class="step">
+        <figure class="step" id="step-04">
           <img src="images/waterbird/04-stands.jpg" alt="Photographer mounting the curved track onto a wheeled stand" loading="lazy">
           <figcaption>
             <span class="step-num">04</span>
@@ -115,7 +132,7 @@
           </figcaption>
         </figure>
 
-        <figure class="step">
+        <figure class="step" id="step-05">
           <img src="images/waterbird/05-cables.jpg" alt="Cable plugged into the back of the controller" loading="lazy">
           <figcaption>
             <span class="step-num">05</span>
@@ -131,7 +148,7 @@
 
         <h4 class="phase">3 &middot; Troubleshooting</h4>
 
-        <figure class="step step-alert">
+        <figure class="step step-alert" id="step-06">
           <img src="images/waterbird/06-joystick-swap.jpg" alt="Finger on the joystick of the controller" loading="lazy">
           <figcaption>
             <span class="step-num">06</span>
@@ -143,7 +160,7 @@
 
         <h4 class="phase">4 &middot; Angle the track for a two-shot</h4>
 
-        <figure class="step">
+        <figure class="step" id="step-07">
           <img src="images/waterbird/07-center-arrow.jpg" alt="Arrow sticker marking the centre of the track" loading="lazy">
           <figcaption>
             <span class="step-num">07</span>
@@ -153,7 +170,7 @@
           </figcaption>
         </figure>
 
-        <figure class="step">
+        <figure class="step" id="step-08">
           <img src="images/waterbird/08-crosshair.jpg" alt="Camera monitor showing a couch with the crosshair centred" loading="lazy">
           <figcaption>
             <span class="step-num">08</span>
@@ -163,7 +180,7 @@
           </figcaption>
         </figure>
 
-        <figure class="step">
+        <figure class="step" id="step-09">
           <img src="images/waterbird/09-adjust-track.jpg" alt="Hands releasing the brake and nudging the end of the track" loading="lazy">
           <figcaption>
             <span class="step-num">09</span>
@@ -176,7 +193,7 @@
 
         <h4 class="phase">5 &middot; Program the move</h4>
 
-        <figure class="step">
+        <figure class="step" id="step-10">
           <img src="images/waterbird/10-set-points.jpg" alt="Finger pressing a button on the controller" loading="lazy">
           <figcaption>
             <span class="step-num">10</span>
@@ -191,7 +208,7 @@
           </figcaption>
         </figure>
 
-        <figure class="step">
+        <figure class="step" id="step-11">
           <img src="images/waterbird/11-dials.jpg" alt="Hand turning a dial on the controller" loading="lazy">
           <figcaption>
             <span class="step-num">11</span>
@@ -210,7 +227,7 @@
 
         <h4 class="phase">6 &middot; Manual mode</h4>
 
-        <figure class="step">
+        <figure class="step" id="step-12">
           <img src="images/waterbird/12-manual-speed.jpg" alt="Photographer adjusting speed on the controller during a move" loading="lazy">
           <figcaption>
             <span class="step-num">12</span>
@@ -233,7 +250,7 @@
           </figure>
         </div>
 
-        <aside class="callout">
+        <aside class="callout" id="checklist">
           <h5>Quick checklist</h5>
           <ul>
             <li>Brakes <strong>up</strong> (unlocked) before the carriage moves.</li>
@@ -254,6 +271,8 @@
     <img alt="">
   </dialog>
 
+  <script src="search-index.js?v=1"></script>
+  <script src="search.js?v=1"></script>
   <script>
     const toggle = document.querySelector('.nav-toggle');
     const nav = document.getElementById('site-nav');
